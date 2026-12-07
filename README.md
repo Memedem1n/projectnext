@@ -2,6 +2,18 @@
 
 Modern bir Next.js tabanlı sınıflandırılmış ilanlar platformu (Next-generation classifieds platform)
 
+## English summary
+
+**Sparse Ride** is a classifieds platform for vehicles, built with the Next.js App Router.
+
+- **Listing flow:** a six-step wizard covering category and vehicle hierarchy, details, a visual damage selector, equipment, photo upload and publishing
+- **Browse:** dynamic category pages with hierarchical filters, and listing pages with an image gallery, damage report, seller sidebar and map
+- **Accounts:** registration and login with JWT sessions, protected routes, a user dashboard, corporate (dealer) registration and an admin panel
+- **Stack:** Next.js 16, React 19, TypeScript, Tailwind CSS 4, Prisma with PostgreSQL on Supabase, Supabase Storage and Leaflet maps
+- **Tooling:** Vitest and Playwright test setup, plus a GitHub Actions CI workflow
+
+The rest of this README is in Turkish.
+
 ## 🚀 Teknoloji Stack
 
 ### **Frontend**
